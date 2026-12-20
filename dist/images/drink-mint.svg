@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bgMint" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#133326"/>
+      <stop offset="100%" stop-color="#091711"/>
+    </radialGradient>
+    <linearGradient id="limeLiquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a7f3d0"/>
+      <stop offset="45%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="glassShine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.4)"/>
+      <stop offset="18%" stop-color="rgba(255,255,255,0.06)"/>
+      <stop offset="85%" stop-color="rgba(255,255,255,0.05)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.32)"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgMint)"/>
+  <ellipse cx="400" cy="518" rx="145" ry="24" fill="rgba(0,0,0,0.5)"/>
+  <!-- Straw -->
+  <rect x="446" y="75" width="14" height="220" rx="7" transform="rotate(10 450 180)" fill="#f59e0b"/>
+  <!-- Glass -->
+  <path d="M302 185 L324 495 Q327 512 400 512 Q473 512 476 495 L498 185 Z" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.35)" stroke-width="4"/>
+  <!-- Liquid -->
+  <path d="M306 225 L324 492 Q327 508 400 508 Q473 508 476 492 L494 225 Z" fill="url(#limeLiquid)" opacity="0.88"/>
+  <!-- Ice cubes -->
+  <rect x="342" y="255" width="52" height="48" rx="10" transform="rotate(-14 368 279)" fill="rgba(255,255,255,0.38)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <rect x="405" y="275" width="52" height="48" rx="10" transform="rotate(16 431 299)" fill="rgba(255,255,255,0.34)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <rect x="368" y="340" width="54" height="50" rx="10" transform="rotate(8 395 365)" fill="rgba(255,255,255,0.28)" stroke="rgba(255,255,255,0.45)" stroke-width="2"/>
+  <!-- Lime wheel on rim -->
+  <g transform="translate(495,188) rotate(22)">
+    <circle cx="0" cy="0" r="46" fill="#65a30d"/>
+    <circle cx="0" cy="0" r="39" fill="#d9f99d"/>
+    <path d="M0-35 L0 35 M-35 0 L35 0 M-25-25 L25 25 M-25 25 L25-25" stroke="#bef264" stroke-width="4"/>
+  </g>
+  <!-- Mint leaves -->
+  <ellipse cx="365" cy="212" rx="28" ry="14" transform="rotate(-28 365 212)" fill="#15803d"/>
+  <ellipse cx="408" cy="204" rx="26" ry="13" transform="rotate(20 408 204)" fill="#16a34a"/>
+  <!-- Bubbles -->
+  <circle cx="350" cy="435" r="5" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="430" cy="450" r="4" fill="rgba(255,255,255,0.55)"/>
+  <circle cx="395" cy="472" r="6" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="445" cy="390" r="4" fill="rgba(255,255,255,0.55)"/>
+  <path d="M302 185 L324 495 Q327 512 400 512 Q473 512 476 495 L498 185 Z" fill="url(#glassShine)"/>
+</svg>

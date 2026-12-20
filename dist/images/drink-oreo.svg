@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#3a231c"/>
+      <stop offset="100%" stop-color="#160d0a"/>
+    </radialGradient>
+    <linearGradient id="shake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5c3a28"/>
+      <stop offset="50%" stop-color="#3c2216"/>
+      <stop offset="100%" stop-color="#22110a"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.35)"/>
+      <stop offset="20%" stop-color="rgba(255,255,255,0.06)"/>
+      <stop offset="85%" stop-color="rgba(255,255,255,0.05)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.28)"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="515" rx="150" ry="26" fill="rgba(0,0,0,0.55)"/>
+  <!-- Straw -->
+  <rect x="442" y="75" width="16" height="190" rx="8" transform="rotate(11 450 170)" fill="#d92323"/>
+  <rect x="444" y="75" width="5" height="190" rx="2" transform="rotate(11 450 170)" fill="rgba(255,255,255,0.35)"/>
+  <!-- Glass body -->
+  <path d="M295 215 L322 495 Q325 512 400 512 Q475 512 478 495 L505 215 Z" fill="url(#shake)" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>
+  <!-- Chocolate drip -->
+  <path d="M300 220 Q320 265 335 235 Q352 290 368 242 Q390 278 412 240 Q435 295 452 244 Q475 270 499 225 L502 215 L298 215 Z" fill="#1b0d07"/>
+  <!-- Cookie crumbles -->
+  <circle cx="355" cy="340" r="8" fill="#180e0a"/>
+  <circle cx="430" cy="380" r="10" fill="#180e0a"/>
+  <circle cx="385" cy="435" r="7" fill="#180e0a"/>
+  <circle cx="445" cy="310" r="6" fill="#180e0a"/>
+  <circle cx="340" cy="410" r="9" fill="#180e0a"/>
+  <!-- Whipped cream dome -->
+  <path d="M300 215 Q295 170 340 162 Q355 125 400 120 Q445 125 460 162 Q505 170 500 215 Z" fill="#fff7ed"/>
+  <path d="M325 180 Q365 195 400 182 Q440 195 475 178" fill="none" stroke="#e7d8c9" stroke-width="5" stroke-linecap="round"/>
+  <!-- Oreo biscuit on top -->
+  <g transform="translate(365,112) rotate(-18)">
+    <ellipse cx="0" cy="0" rx="34" ry="18" fill="#1f1816"/>
+    <ellipse cx="0" cy="-5" rx="32" ry="15" fill="#2c2320"/>
+    <ellipse cx="0" cy="-7" rx="22" ry="9" fill="none" stroke="#473935" stroke-width="2"/>
+  </g>
+  <!-- Glass highlight -->
+  <path d="M295 215 L322 495 Q325 512 400 512 Q475 512 478 495 L505 215 Z" fill="url(#glass)"/>
+</svg>
